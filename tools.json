@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Concrete volume",
+    "kind": "volume",
+    "unit": "m\u00b3"
+  },
+  {
+    "name": "Screed volume",
+    "kind": "volume",
+    "unit": "m\u00b3"
+  },
+  {
+    "name": "Bricks needed",
+    "kind": "material",
+    "unit": "bricks"
+  },
+  {
+    "name": "Tiles needed",
+    "kind": "material",
+    "unit": "tiles"
+  },
+  {
+    "name": "Paint litres",
+    "kind": "material",
+    "unit": "L"
+  },
+  {
+    "name": "Plaster bags",
+    "kind": "material",
+    "unit": "bags"
+  },
+  {
+    "name": "Insulation rolls",
+    "kind": "material",
+    "unit": "rolls"
+  },
+  {
+    "name": "Roofing sheets",
+    "kind": "material",
+    "unit": "sheets"
+  },
+  {
+    "name": "Rebar weight",
+    "kind": "weight",
+    "unit": "kg"
+  },
+  {
+    "name": "Formwork area",
+    "kind": "area",
+    "unit": "m\u00b2"
+  },
+  {
+    "name": "Gravel tonnes",
+    "kind": "weight",
+    "unit": "t"
+  },
+  {
+    "name": "Sand volume",
+    "kind": "volume",
+    "unit": "m\u00b3"
+  },
+  {
+    "name": "Cement bags",
+    "kind": "material",
+    "unit": "bags"
+  },
+  {
+    "name": "Drywall sheets",
+    "kind": "material",
+    "unit": "sheets"
+  },
+  {
+    "name": "Screws needed",
+    "kind": "material",
+    "unit": "screws"
+  },
+  {
+    "name": "Labour quote",
+    "kind": "quote",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Waste allowance",
+    "kind": "markup",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Floor area",
+    "kind": "area",
+    "unit": "m\u00b2"
+  },
+  {
+    "name": "Wall area",
+    "kind": "area",
+    "unit": "m\u00b2"
+  },
+  {
+    "name": "Stair riser height",
+    "kind": "ratio",
+    "unit": "cm"
+  }
+]
